@@ -42,13 +42,14 @@ h2{font-size:27px;font-weight:800;letter-spacing:-.6px;margin-bottom:8px}
 .thesis{background:linear-gradient(100deg,rgba(0,196,179,.12),rgba(0,153,209,.04));border:1px solid rgba(0,196,179,.25);border-radius:16px;padding:24px 26px;margin:22px 0;font-size:16px;line-height:1.6}
 .thesis b{color:#fff}
 /* stat row */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:22px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:13px;margin:22px 0}
 @media(max-width:880px){.stats{grid-template-columns:1fr 1fr}.stages{flex-wrap:wrap}.stage{flex:1 1 30%}}
 .st{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:18px}
 .st .v{font-family:var(--mono);font-size:25px;font-weight:800;letter-spacing:-1px}
 .st .k{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--t3);font-weight:700;margin-top:7px}
 .st .s{font-size:12px;color:var(--t2);margin-top:4px}
-.st.g .v{color:var(--green)}.st.t .v{color:var(--teal)}.st.b .v{color:var(--blue2)}.st.o .v{color:var(--orange)}.st.r .v{color:#f87171}.st.p .v{color:var(--purple)}
+.st.g .v{color:var(--green)}.st.t .v{color:var(--teal)}.st.b .v{color:var(--blue2)}.st.o .v{color:var(--orange)}
+.st.p .v{color:var(--purple)}.st.r .v{color:#f87171}.st.p .v{color:var(--purple)}
 /* narrative cards */
 .ncard{background:var(--surf);border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:14px;padding:20px 22px;margin:14px 0}
 .ncard.win{border-left-color:var(--green)}.ncard.gap{border-left-color:var(--orange)}.ncard.proof{border-left-color:var(--teal)}
@@ -123,6 +124,7 @@ h2{font-size:27px;font-weight:800;letter-spacing:-.6px;margin-bottom:8px}
 <div class="st t"><div class="v">474</div><div class="k">Known Accounts Reached</div><div class="s">in CRM nurture and ad-exposed</div></div>
 <div class="st g"><div class="v">3.9x</div><div class="k">Precision Signal</div><div class="s">mid-market bank CTR vs avg</div></div>
 <div class="st o"><div class="v">0 / 17</div><div class="k">The Conversion Blocker</div><div class="s">BOF lead-form opens vs completions</div></div>
+<div class="st p"><div class="v">$768K</div><div class="k">Open Pipeline, Engaged Accounts</div><div class="s">+ $78,898 won · account coverage · CRM-synced floor</div></div>
 </div>
 
 <div class="two">
@@ -136,7 +138,24 @@ h2{font-size:27px;font-weight:800;letter-spacing:-.6px;margin-bottom:8px}
 </section>
 
 <!-- ================= ACCOUNT + PIPELINE ================= -->
-<section class="panel diag" id="p-account"><div class="diagbar"><i></i> Account + Pipeline · ABM Cross-Source Intelligence</div><iframe class="dframe" data-key="abm" title="Account + Pipeline · ABM Cross-Source Intelligence"></iframe></section><section class="panel diag" id="p-activation"><div class="diagbar"><i></i> Activation · Engaged-Account Outreach Console</div><iframe class="dframe" data-key="activation" title="Activation Console"></iframe></section>
+<section class="panel" id="p-account">
+<div class="kicker">CRM cross-reference · LinkedIn-engaged × HubSpot</div>
+<h2>The warm pool is in pipeline, not just engaged</h2>
+<p class="lead">We matched the 2,896 LinkedIn-engaged companies against Agent IQ's HubSpot. The accounts we have been putting in front of buyers are the same accounts now sitting in live pipeline and in the one closed-won deal.</p>
+<div class="note" style="background:rgba(244,162,97,.09);border-color:rgba(244,162,97,.3);font-size:12.5px"><b style="color:var(--orange)">How to read these numbers.</b> Engagement on these accounts is primarily impression-level <b>air cover</b>, so the figures represent <b>account coverage</b>, the right banks being reached and now showing up in pipeline, rather than direct click-level conversion attribution. MONTERRA is the standout at the highest engagement tier. Figures reflect CRM records currently synced through Windsor and are a conservative floor.</div>
+<div class="stats">
+<div class="st g"><div class="v">$78,898</div><div class="k">Closed Won</div><div class="s">First Commerce Bank · in the engaged set</div></div>
+<div class="st p"><div class="v">$768K</div><div class="k">Open Pipeline · 6 deals</div><div class="s">74% of all visible open pipeline, on reached accounts</div></div>
+<div class="st o"><div class="v">$438K</div><div class="k">Closed Lost · 6 deals</div><div class="s">mostly legacy, see below</div></div>
+<div class="st b"><div class="v">33</div><div class="k">Engaged Accounts in CRM</div><div class="s">21 company-only · 8 deal-only · 4 both</div></div>
+</div>
+<div class="two">
+<div class="ncard win"><h4>The won deal, framed honestly</h4><p>First Commerce Bank, $78,898, closed-won 2026-05-26, confirmed in the engaged set. Source is OFFLINE (a sales-led close) at Very Low engagement, so the claim is "the account was in our reached set," not "LinkedIn converted it." That framing survives scrutiny.</p></div>
+<div class="ncard"><h4>$768K open on accounts we reached</h4><p>United Bank $275K, MONTERRA $158K (the one Very High engagement deal), Community West $157K, Kinetic $100K, Alliance $78K. The strongest forward number: three-quarters of all visible open pipeline sits on accounts the program has been covering.</p></div>
+</div>
+<div class="ncard" style="border-left-color:var(--orange)"><h4>Closed-lost in context</h4><p>The CRM view carries a number of Closed Lost deals, but the large majority were created between 2019 and 2024, legacy pipeline that predates this program. In the period the program has been live, the cohort is <b>one won, nine open, zero lost</b>. Two of the legacy losses (GE $210K, Empeople $140K) closed on "lack of engagement / no response," which is exactly the gap that sustained mid-funnel retargeting is built to close.</p></div>
+<div class="note"><b>Data scope:</b> these figures reflect the CRM records currently synced through Windsor and are treated as a conservative floor. Full-CRM reconciliation only adds to the picture.</div>
+<div class="diag"><div class="diagbar"><i></i> Account + Pipeline · ABM Cross-Source Intelligence</div><iframe class="dframe" data-key="abm" title="Account + Pipeline · ABM Cross-Source Intelligence"></iframe></div></section><section class="panel diag" id="p-activation"><div class="diagbar"><i></i> Activation · Engaged-Account Outreach Console</div><iframe class="dframe" data-key="activation" title="Activation Console"></iframe></section>
 
 <!-- ================= AUDIENCE ================= -->
 <section class="panel diag" id="p-audience"><div class="diagbar"><i></i> Audience Insights · Segment Intelligence</div><iframe class="dframe" data-key="audience" title="Audience Insights · Segment Intelligence"></iframe></section>
@@ -175,7 +194,7 @@ h2{font-size:27px;font-weight:800;letter-spacing:-.6px;margin-bottom:8px}
 </div>
 <div style="margin:18px 0 10px">
 <div class="phase"><div class="when"><div class="d">Days 0-30</div><div class="t">Stop the bleed, stand up capture, open the console</div></div><div>
-<ul><li>Cut TOF LinkedIn campaigns. Repoint LinkedIn budget to retargeting, persona MOF and the BOF offer.</li><li>Audit and stand up Google in-market search for top-of-funnel demand capture. Lead with a free audit if it is run elsewhere.</li><li>Audit the 57 ABM accounts with zero ad delivery, push frequency on the 184 medium-tier accounts, and ship community-bank and credit-union landing pages to lift site conversion off 1.2%.</li><li>Fix the BOF lead form. 17 opens and 0 completions is the single fastest conversion unlock in the account.</li><li>Launch the Activation console: enrich the committee on the top engaged accounts and begin email and LinkedIn outreach to the named decision-makers, pushing to demo.</li></ul></div></div>
+<ul><li>Cut TOF LinkedIn campaigns. Repoint LinkedIn budget to retargeting, persona MOF and the BOF offer.</li><li>Audit and stand up Google in-market search for top-of-funnel demand capture, consolidating any search activity currently running elsewhere.</li><li>Audit the 57 ABM accounts with zero ad delivery, push frequency on the 184 medium-tier accounts, and ship community-bank and credit-union landing pages to lift site conversion off 1.2%.</li><li>Fix the BOF lead form. 17 opens and 0 completions is the single fastest conversion unlock in the account.</li><li>Launch the Activation console: enrich the committee on the top engaged accounts and begin email and LinkedIn outreach to the named decision-makers, pushing to demo.</li></ul></div></div>
 <div class="phase"><div class="when"><div class="d">Days 30-60</div><div class="t">Prove conversion on the warm pool</div></div><div>
 <ul><li>Run the three-persona outreach across engaged accounts. Book demos. This is the proof Reach is graded on.</li><li>Fix Finance delivery and serve the ROI angle. Over-weight the two silent committee personas.</li><li>Instrument deal tracking: a clean HubSpot deal export and CAPI so spend ties to demos and pipeline.</li><li>Report cost-per-demo and LinkedIn-attributed pipeline. Tighten reach to the 201-plus employee ICP.</li></ul></div></div>
 <div class="phase" style="border-left-color:transparent;padding-bottom:10px"><div class="when"><div class="d">Days 60-90</div><div class="t">Scale what is proven</div></div><div>
